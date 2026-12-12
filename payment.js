@@ -1,1 +1,1 @@
-console.log("payment script loaded");
+console.log("payments from branch script loaded");
